@@ -1,0 +1,17 @@
+<body>
+  <div class="container">
+    <h1>Simple Firebase Chatbot</h1>
+
+    <!-- textarea, not div, so JS can use .value -->
+    <textarea id="chatbox" class="chat-box" readonly></textarea>
+
+    <div class="input-area">
+      <!-- id must be msg (matches chatbot.js) -->
+      <input type="text" id="msg" placeholder="Type a message…" autocomplete="off" />
+      <!-- id must be send (matches chatbot.js) -->
+      <button id="send">Send</button>
+    </div>
+  </div>
+
+  <script type="module" src="chatbot.js"></script>
+</body>
